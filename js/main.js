@@ -110,7 +110,8 @@ const ROOM_MEDIA = {
   "4 Seater Room": [
     "images/4 seater img 1.png",
     "images/4 seater image 2.png",
-    "images/4 seater img 3.png"
+    "images/4 seater img 3.png",
+    "images/Building & Entrance.jpeg"
   ],
   "3 Seater Room": [
     "images/3 Seater Room.jpeg",
